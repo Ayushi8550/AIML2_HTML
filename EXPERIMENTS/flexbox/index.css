@@ -4,6 +4,9 @@
     height: 300px;
     width: 800px;
     border: 1px solid black;
+    flex-wrap: wrap;
+    /*justify-content: space-evenly;*/
+    gap: 10px;
 
 }
 .item{
@@ -13,4 +16,9 @@
     background-color: aqua;
     text-align: center;
     line-height: 100px;
+}
+
+.item2{
+    order: -1;
+    flex-grow: 2;
 }
